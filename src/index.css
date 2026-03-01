@@ -1,0 +1,33 @@
+/* index.css or src/index.css */
+@import "tailwindcss";
+
+/* Custom theme variables (gaming palette) */
+@theme {
+  --color-gaming-dark: #0A0F1E;
+  --color-gaming-card: #111827;
+  --color-neon-cyan: #06b6d4;
+  --color-neon-blue: #3b82f6;
+  --color-neon-purple: #c026d3;
+  --color-neon-green: #10b981;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-gaming-dark);
+    color: #e5e7eb; /* gray-200 */
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 8px rgba(6, 182, 212, 0.6);
+  }
+  .box-glow {
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.3);
+  }
+}
